@@ -1,0 +1,84 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header{
+    width: 100%;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+.hadi{
+    color: rgb(48, 107, 73);
+    white-space: pre;
+}
+
+.bio{
+    padding: 1rem;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    background-color: #f0c9c9;
+    border-radius: 10px;
+}
+
+.bio img{
+    border-radius: 10px;
+    box-shadow: 0 0 5px 1px black;
+    transition: transform 1s;
+    width: 95%;
+    align-self: center;
+}
+.bio img:hover{
+    transform: scale(.99);
+    cursor: pointer;
+}
+
+h2{
+    margin: 1rem 0;
+}
+
+.bio p{
+    margin: 5px 0;
+    text-align: justify;
+}
+
+.achievements{
+    width: 90%;
+    margin: 1rem;
+    border-radius: 10px;
+    background-color: #f0c9c9;
+    padding: 1rem;
+}
+
+ul{
+    list-style: square;
+    margin-left: 30px;
+}
+li{
+    margin: 5px 0;
+}
+
+footer{
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+}
+
+footer a{
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover{
+    color: rgb(121, 105, 18);
+}
